@@ -1,0 +1,1436 @@
+Model,True Gesture,Predicted Gesture,Confidence
+KNN,Circle CCW,Wave,0.5714285714285714
+KNN,Circle CCW,Triangle,0.5714285714285714
+KNN,Circle CCW,Circle CCW,0.5714285714285714
+KNN,Circle CCW,Circle CCW,0.42857142857142855
+KNN,Circle CCW,Triangle,0.7142857142857143
+KNN,Circle CCW,Triangle,1.0
+KNN,Circle CCW,Circle CCW,0.5714285714285714
+KNN,Circle CCW,Triangle,0.8571428571428571
+KNN,Circle CCW,Circle CCW,0.42857142857142855
+KNN,Circle CCW,Triangle,0.8571428571428571
+KNN,Circle CCW,Triangle,0.5714285714285714
+KNN,Circle CCW,Circle CCW,0.5714285714285714
+KNN,Circle CCW,Triangle,0.5714285714285714
+KNN,Circle CCW,Draw X,0.42857142857142855
+KNN,Circle CCW,Circle CCW,0.5714285714285714
+KNN,Circle CCW,Circle CCW,0.7142857142857143
+KNN,Circle CCW,Triangle,0.42857142857142855
+KNN,Circle CCW,Triangle,0.7142857142857143
+KNN,Circle CCW,Triangle,1.0
+KNN,Circle CCW,Triangle,1.0
+KNN,Circle CCW,Swipe Left,0.5714285714285714
+KNN,Circle CCW,Swipe Left,0.42857142857142855
+KNN,Circle CCW,Circle CCW,0.42857142857142855
+KNN,Circle CCW,Swipe Left,0.7142857142857143
+KNN,Circle CCW,Triangle,0.5714285714285714
+KNN,Circle CCW,Circle CCW,0.5714285714285714
+KNN,Circle CCW,Circle CCW,0.8571428571428571
+KNN,Circle CCW,Circle CCW,0.7142857142857143
+KNN,Circle CCW,Wave,0.2857142857142857
+KNN,Circle CCW,Draw X,0.5714285714285714
+KNN,Circle CCW,Draw X,0.5714285714285714
+KNN,Circle CCW,Wave,0.2857142857142857
+KNN,Triangle,Circle CCW,0.5714285714285714
+KNN,Triangle,Circle CCW,0.5714285714285714
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,0.5714285714285714
+KNN,Triangle,Triangle,0.8571428571428571
+KNN,Triangle,Triangle,0.7142857142857143
+KNN,Triangle,Triangle,0.7142857142857143
+KNN,Triangle,Triangle,0.5714285714285714
+KNN,Triangle,Triangle,0.7142857142857143
+KNN,Triangle,Triangle,0.8571428571428571
+KNN,Triangle,Triangle,0.8571428571428571
+KNN,Triangle,Triangle,0.7142857142857143
+KNN,Triangle,Triangle,0.7142857142857143
+KNN,Triangle,Triangle,0.7142857142857143
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,0.7142857142857143
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,0.7142857142857143
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,0.8571428571428571
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,0.8571428571428571
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,1.0
+KNN,Triangle,Triangle,0.7142857142857143
+KNN,Triangle,Wave,0.5714285714285714
+KNN,Triangle,Wave,0.8571428571428571
+KNN,Triangle,Triangle,0.8571428571428571
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,0.8571428571428571
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,0.8571428571428571
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,0.8571428571428571
+KNN,Swipe Left,Swipe Left,0.8571428571428571
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,0.5714285714285714
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Left,Swipe Left,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Wave,0.7142857142857143
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,0.7142857142857143
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Swipe Right,Swipe Right,1.0
+KNN,Wave,Wave,0.8571428571428571
+KNN,Wave,Wave,0.8571428571428571
+KNN,Wave,Wave,0.5714285714285714
+KNN,Wave,Wave,1.0
+KNN,Wave,Wave,1.0
+KNN,Wave,Wave,0.7142857142857143
+KNN,Wave,Wave,0.8571428571428571
+KNN,Wave,Wave,1.0
+KNN,Wave,Wave,0.7142857142857143
+KNN,Wave,Wave,1.0
+KNN,Wave,Wave,1.0
+KNN,Wave,Wave,0.7142857142857143
+KNN,Wave,Wave,0.42857142857142855
+KNN,Wave,Wave,1.0
+KNN,Wave,Wave,0.8571428571428571
+KNN,Wave,Wave,0.42857142857142855
+KNN,Wave,Wave,0.7142857142857143
+KNN,Wave,Wave,0.8571428571428571
+KNN,Wave,Wave,1.0
+KNN,Wave,Wave,0.5714285714285714
+KNN,Wave,Wave,0.8571428571428571
+KNN,Wave,Wave,0.8571428571428571
+KNN,Wave,Wave,0.8571428571428571
+KNN,Wave,Wave,0.7142857142857143
+KNN,Wave,Draw X,0.42857142857142855
+KNN,Wave,Draw X,0.42857142857142855
+KNN,Wave,Swipe Right,0.2857142857142857
+KNN,Wave,Wave,0.8571428571428571
+KNN,Wave,Wave,0.5714285714285714
+KNN,Wave,Wave,0.5714285714285714
+KNN,Wave,Wave,0.5714285714285714
+KNN,Wave,Wave,0.7142857142857143
+KNN,Clap,Clap,0.5714285714285714
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,0.5714285714285714
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,0.5714285714285714
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,0.7142857142857143
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,0.5714285714285714
+KNN,Clap,Clap,0.7142857142857143
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,1.0
+KNN,Clap,Clap,0.8571428571428571
+KNN,Clap,Clap,1.0
+KNN,Arm Cross,Arm Cross,0.8571428571428571
+KNN,Arm Cross,Clap,0.5714285714285714
+KNN,Arm Cross,Arm Cross,0.7142857142857143
+KNN,Arm Cross,Arm Cross,0.5714285714285714
+KNN,Arm Cross,Clap,0.5714285714285714
+KNN,Arm Cross,Arm Cross,1.0
+KNN,Arm Cross,Arm Cross,0.7142857142857143
+KNN,Arm Cross,Clap,0.5714285714285714
+KNN,Arm Cross,Arm Cross,0.5714285714285714
+KNN,Arm Cross,Clap,0.8571428571428571
+KNN,Arm Cross,Clap,0.5714285714285714
+KNN,Arm Cross,Arm Cross,0.8571428571428571
+KNN,Arm Cross,Arm Cross,0.5714285714285714
+KNN,Arm Cross,Clap,0.5714285714285714
+KNN,Arm Cross,Arm Cross,0.7142857142857143
+KNN,Arm Cross,Arm Cross,0.7142857142857143
+KNN,Arm Cross,Arm Cross,0.8571428571428571
+KNN,Arm Cross,Arm Cross,0.8571428571428571
+KNN,Arm Cross,Arm Cross,0.7142857142857143
+KNN,Arm Cross,Arm Cross,0.8571428571428571
+KNN,Arm Cross,Arm Cross,0.5714285714285714
+KNN,Arm Cross,Arm Cross,0.7142857142857143
+KNN,Arm Cross,Arm Cross,0.5714285714285714
+KNN,Arm Cross,Arm Cross,1.0
+KNN,Arm Cross,Arm Cross,0.8571428571428571
+KNN,Arm Cross,Arm Cross,0.7142857142857143
+KNN,Arm Cross,Arm Cross,0.5714285714285714
+KNN,Arm Cross,Arm Cross,1.0
+KNN,Arm Cross,Arm Cross,0.8571428571428571
+KNN,Arm Cross,Clap,0.5714285714285714
+KNN,Arm Cross,Arm Cross,0.7142857142857143
+KNN,Arm Cross,Arm Cross,0.7142857142857143
+KNN,Draw X,Draw X,0.5714285714285714
+KNN,Draw X,Draw X,0.7142857142857143
+KNN,Draw X,Draw X,0.8571428571428571
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,0.5714285714285714
+KNN,Draw X,Wave,0.5714285714285714
+KNN,Draw X,Wave,0.42857142857142855
+KNN,Draw X,Wave,0.7142857142857143
+KNN,Draw X,Draw X,0.8571428571428571
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,0.7142857142857143
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,0.8571428571428571
+KNN,Draw X,Draw X,0.5714285714285714
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,0.42857142857142855
+KNN,Draw X,Triangle,0.42857142857142855
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,1.0
+KNN,Draw X,Draw X,0.5714285714285714
+KNN,Draw X,Draw X,0.8571428571428571
+KNN,Draw X,Draw X,0.7142857142857143
+KNN,Circle CW,Draw X,0.5714285714285714
+KNN,Circle CW,Circle CW,0.5714285714285714
+KNN,Circle CW,Circle CW,0.8571428571428571
+KNN,Circle CW,Circle CW,0.8571428571428571
+KNN,Circle CW,Circle CW,0.7142857142857143
+KNN,Circle CW,Circle CW,0.7142857142857143
+KNN,Circle CW,Circle CW,0.7142857142857143
+KNN,Circle CW,Circle CW,0.42857142857142855
+KNN,Circle CW,Circle CW,1.0
+KNN,Circle CW,Circle CW,0.8571428571428571
+KNN,Circle CW,Circle CW,1.0
+KNN,Circle CW,Circle CW,1.0
+KNN,Circle CW,Circle CW,1.0
+KNN,Circle CW,Circle CW,0.8571428571428571
+KNN,Circle CW,Circle CW,0.7142857142857143
+KNN,Circle CW,Circle CW,0.7142857142857143
+KNN,Circle CW,Wave,0.5714285714285714
+KNN,Circle CW,Wave,0.7142857142857143
+KNN,Circle CW,Wave,0.7142857142857143
+KNN,Circle CW,Wave,0.7142857142857143
+KNN,Circle CW,Circle CW,0.5714285714285714
+KNN,Circle CW,Circle CW,0.8571428571428571
+KNN,Circle CW,Circle CW,1.0
+KNN,Circle CW,Circle CW,0.8571428571428571
+KNN,Circle CW,Circle CW,1.0
+KNN,Circle CW,Draw X,0.5714285714285714
+KNN,Circle CW,Circle CW,1.0
+KNN,Circle CW,Circle CW,0.8571428571428571
+KNN,Circle CW,Swipe Right,0.5714285714285714
+KNN,Circle CW,Swipe Right,1.0
+KNN,Circle CW,Swipe Right,0.8571428571428571
+KNN,Circle CW,Swipe Right,0.5714285714285714
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Triangle,
+SVM,Circle CCW,Triangle,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Triangle,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Triangle,
+SVM,Circle CCW,Triangle,
+SVM,Circle CCW,Triangle,
+SVM,Circle CCW,Circle CW,
+SVM,Circle CCW,Circle CW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Circle CCW,
+SVM,Circle CCW,Draw X,
+SVM,Circle CCW,Draw X,
+SVM,Circle CCW,Draw X,
+SVM,Circle CCW,Draw X,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Circle CCW,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Circle CCW,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Triangle,
+SVM,Triangle,Wave,
+SVM,Triangle,Triangle,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Draw X,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Left,Swipe Left,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Wave,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Wave,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Swipe Right,Swipe Right,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Circle CCW,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Circle CCW,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Circle CW,
+SVM,Wave,Wave,
+SVM,Wave,Circle CW,
+SVM,Wave,Wave,
+SVM,Wave,Arm Cross,
+SVM,Wave,Arm Cross,
+SVM,Wave,Arm Cross,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Wave,Wave,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Arm Cross,
+SVM,Clap,Clap,
+SVM,Clap,Arm Cross,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Clap,Clap,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Clap,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Arm Cross,Arm Cross,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Wave,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Arm Cross,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Draw X,Draw X,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+SVM,Circle CW,Circle CW,
+DecisionTree,Circle CCW,Triangle,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Triangle,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Triangle,1.0
+DecisionTree,Circle CCW,Wave,1.0
+DecisionTree,Circle CCW,Triangle,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Wave,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Wave,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Circle CCW,Draw X,1.0
+DecisionTree,Circle CCW,Draw X,1.0
+DecisionTree,Circle CCW,Draw X,1.0
+DecisionTree,Circle CCW,Circle CCW,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Draw X,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Triangle,Draw X,1.0
+DecisionTree,Triangle,Draw X,1.0
+DecisionTree,Triangle,Wave,1.0
+DecisionTree,Triangle,Triangle,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Circle CCW,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Draw X,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Left,Swipe Left,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Left,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Circle CCW,1.0
+DecisionTree,Swipe Right,Circle CCW,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Circle CW,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Swipe Right,Swipe Right,1.0
+DecisionTree,Wave,Draw X,1.0
+DecisionTree,Wave,Draw X,1.0
+DecisionTree,Wave,Draw X,1.0
+DecisionTree,Wave,Draw X,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Circle CCW,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Circle CCW,1.0
+DecisionTree,Wave,Draw X,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Wave,1.0
+DecisionTree,Wave,Triangle,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Arm Cross,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Arm Cross,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Wave,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Wave,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Arm Cross,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Clap,Clap,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Clap,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Arm Cross,1.0
+DecisionTree,Arm Cross,Clap,1.0
+DecisionTree,Arm Cross,Clap,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Triangle,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Swipe Left,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Circle CCW,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Triangle,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Wave,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Triangle,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Wave,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Draw X,Draw X,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Swipe Right,1.0
+DecisionTree,Circle CW,Swipe Right,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Triangle,1.0
+DecisionTree,Circle CW,Circle CCW,1.0
+DecisionTree,Circle CW,Circle CCW,1.0
+DecisionTree,Circle CW,Wave,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Swipe Right,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+DecisionTree,Circle CW,Circle CW,1.0
+RandomForest,Circle CCW,Circle CCW,0.28
+RandomForest,Circle CCW,Circle CCW,0.7
+RandomForest,Circle CCW,Circle CCW,0.64
+RandomForest,Circle CCW,Circle CCW,0.64
+RandomForest,Circle CCW,Circle CCW,0.56
+RandomForest,Circle CCW,Circle CCW,0.56
+RandomForest,Circle CCW,Circle CCW,0.54
+RandomForest,Circle CCW,Circle CCW,0.42
+RandomForest,Circle CCW,Circle CCW,0.46
+RandomForest,Circle CCW,Circle CCW,0.68
+RandomForest,Circle CCW,Circle CCW,0.74
+RandomForest,Circle CCW,Circle CCW,0.84
+RandomForest,Circle CCW,Circle CCW,0.56
+RandomForest,Circle CCW,Circle CCW,0.6
+RandomForest,Circle CCW,Circle CCW,0.58
+RandomForest,Circle CCW,Circle CCW,0.66
+RandomForest,Circle CCW,Circle CCW,0.42
+RandomForest,Circle CCW,Circle CCW,0.32
+RandomForest,Circle CCW,Triangle,0.34
+RandomForest,Circle CCW,Triangle,0.36
+RandomForest,Circle CCW,Circle CW,0.36
+RandomForest,Circle CCW,Circle CW,0.36
+RandomForest,Circle CCW,Circle CCW,0.34
+RandomForest,Circle CCW,Swipe Left,0.36
+RandomForest,Circle CCW,Circle CCW,0.68
+RandomForest,Circle CCW,Circle CCW,0.52
+RandomForest,Circle CCW,Circle CCW,0.62
+RandomForest,Circle CCW,Circle CCW,0.62
+RandomForest,Circle CCW,Wave,0.2
+RandomForest,Circle CCW,Circle CCW,0.26
+RandomForest,Circle CCW,Wave,0.22
+RandomForest,Circle CCW,Circle CCW,0.28
+RandomForest,Triangle,Triangle,0.62
+RandomForest,Triangle,Triangle,0.5
+RandomForest,Triangle,Triangle,0.76
+RandomForest,Triangle,Triangle,0.76
+RandomForest,Triangle,Triangle,0.72
+RandomForest,Triangle,Triangle,0.7
+RandomForest,Triangle,Triangle,0.88
+RandomForest,Triangle,Triangle,0.68
+RandomForest,Triangle,Circle CCW,0.38
+RandomForest,Triangle,Triangle,0.6
+RandomForest,Triangle,Triangle,0.5
+RandomForest,Triangle,Triangle,0.78
+RandomForest,Triangle,Triangle,0.62
+RandomForest,Triangle,Triangle,0.52
+RandomForest,Triangle,Triangle,0.66
+RandomForest,Triangle,Triangle,0.6
+RandomForest,Triangle,Triangle,0.58
+RandomForest,Triangle,Triangle,0.52
+RandomForest,Triangle,Triangle,0.42
+RandomForest,Triangle,Triangle,0.5
+RandomForest,Triangle,Draw X,0.36
+RandomForest,Triangle,Triangle,0.8
+RandomForest,Triangle,Triangle,0.62
+RandomForest,Triangle,Triangle,0.52
+RandomForest,Triangle,Triangle,0.68
+RandomForest,Triangle,Triangle,0.78
+RandomForest,Triangle,Triangle,0.82
+RandomForest,Triangle,Triangle,0.88
+RandomForest,Triangle,Triangle,0.42
+RandomForest,Triangle,Wave,0.34
+RandomForest,Triangle,Wave,0.46
+RandomForest,Triangle,Triangle,0.6
+RandomForest,Swipe Left,Swipe Left,0.86
+RandomForest,Swipe Left,Swipe Left,0.9
+RandomForest,Swipe Left,Swipe Left,0.6
+RandomForest,Swipe Left,Swipe Left,0.94
+RandomForest,Swipe Left,Swipe Left,0.68
+RandomForest,Swipe Left,Swipe Left,0.82
+RandomForest,Swipe Left,Swipe Left,0.88
+RandomForest,Swipe Left,Swipe Left,0.8
+RandomForest,Swipe Left,Swipe Left,0.84
+RandomForest,Swipe Left,Swipe Left,0.82
+RandomForest,Swipe Left,Swipe Left,0.9
+RandomForest,Swipe Left,Swipe Left,0.76
+RandomForest,Swipe Left,Swipe Left,0.74
+RandomForest,Swipe Left,Swipe Left,0.84
+RandomForest,Swipe Left,Swipe Left,0.74
+RandomForest,Swipe Left,Swipe Left,0.62
+RandomForest,Swipe Left,Swipe Left,0.5
+RandomForest,Swipe Left,Swipe Left,0.44
+RandomForest,Swipe Left,Swipe Left,0.62
+RandomForest,Swipe Left,Swipe Left,0.52
+RandomForest,Swipe Left,Swipe Left,0.9
+RandomForest,Swipe Left,Swipe Left,0.84
+RandomForest,Swipe Left,Swipe Left,0.96
+RandomForest,Swipe Left,Swipe Left,0.9
+RandomForest,Swipe Left,Swipe Left,0.52
+RandomForest,Swipe Left,Swipe Left,0.64
+RandomForest,Swipe Left,Swipe Left,0.9
+RandomForest,Swipe Left,Swipe Left,0.92
+RandomForest,Swipe Left,Swipe Left,0.34
+RandomForest,Swipe Left,Swipe Left,0.48
+RandomForest,Swipe Left,Swipe Left,0.32
+RandomForest,Swipe Left,Swipe Left,0.5
+RandomForest,Swipe Right,Swipe Right,0.86
+RandomForest,Swipe Right,Swipe Right,0.9
+RandomForest,Swipe Right,Swipe Right,0.88
+RandomForest,Swipe Right,Swipe Right,0.98
+RandomForest,Swipe Right,Wave,0.22
+RandomForest,Swipe Right,Swipe Right,0.64
+RandomForest,Swipe Right,Swipe Right,0.54
+RandomForest,Swipe Right,Circle CW,0.3
+RandomForest,Swipe Right,Swipe Right,0.92
+RandomForest,Swipe Right,Swipe Right,0.9
+RandomForest,Swipe Right,Swipe Right,0.86
+RandomForest,Swipe Right,Swipe Right,0.86
+RandomForest,Swipe Right,Swipe Right,0.92
+RandomForest,Swipe Right,Swipe Right,0.92
+RandomForest,Swipe Right,Swipe Right,0.86
+RandomForest,Swipe Right,Swipe Right,0.88
+RandomForest,Swipe Right,Swipe Right,0.54
+RandomForest,Swipe Right,Swipe Right,0.52
+RandomForest,Swipe Right,Swipe Right,0.66
+RandomForest,Swipe Right,Swipe Right,0.82
+RandomForest,Swipe Right,Swipe Right,0.84
+RandomForest,Swipe Right,Swipe Right,0.88
+RandomForest,Swipe Right,Swipe Right,0.92
+RandomForest,Swipe Right,Swipe Right,0.96
+RandomForest,Swipe Right,Swipe Right,0.72
+RandomForest,Swipe Right,Swipe Right,0.94
+RandomForest,Swipe Right,Swipe Right,0.98
+RandomForest,Swipe Right,Swipe Right,0.78
+RandomForest,Swipe Right,Swipe Right,0.72
+RandomForest,Swipe Right,Swipe Right,0.82
+RandomForest,Swipe Right,Swipe Right,0.8
+RandomForest,Swipe Right,Swipe Right,0.84
+RandomForest,Wave,Wave,0.78
+RandomForest,Wave,Wave,0.74
+RandomForest,Wave,Wave,0.62
+RandomForest,Wave,Wave,0.82
+RandomForest,Wave,Wave,0.54
+RandomForest,Wave,Wave,0.58
+RandomForest,Wave,Wave,0.48
+RandomForest,Wave,Wave,0.54
+RandomForest,Wave,Wave,0.76
+RandomForest,Wave,Wave,0.88
+RandomForest,Wave,Wave,0.74
+RandomForest,Wave,Wave,0.78
+RandomForest,Wave,Wave,0.42
+RandomForest,Wave,Wave,0.56
+RandomForest,Wave,Wave,0.34
+RandomForest,Wave,Wave,0.32
+RandomForest,Wave,Wave,0.32
+RandomForest,Wave,Wave,0.44
+RandomForest,Wave,Wave,0.5
+RandomForest,Wave,Wave,0.38
+RandomForest,Wave,Circle CW,0.38
+RandomForest,Wave,Wave,0.34
+RandomForest,Wave,Wave,0.44
+RandomForest,Wave,Wave,0.56
+RandomForest,Wave,Wave,0.38
+RandomForest,Wave,Wave,0.48
+RandomForest,Wave,Wave,0.5
+RandomForest,Wave,Wave,0.52
+RandomForest,Wave,Wave,0.48
+RandomForest,Wave,Wave,0.44
+RandomForest,Wave,Wave,0.48
+RandomForest,Wave,Wave,0.62
+RandomForest,Clap,Clap,0.6
+RandomForest,Clap,Clap,0.8
+RandomForest,Clap,Clap,0.76
+RandomForest,Clap,Clap,0.7
+RandomForest,Clap,Clap,0.92
+RandomForest,Clap,Clap,0.9
+RandomForest,Clap,Clap,0.72
+RandomForest,Clap,Clap,0.78
+RandomForest,Clap,Clap,0.98
+RandomForest,Clap,Clap,0.84
+RandomForest,Clap,Clap,0.88
+RandomForest,Clap,Clap,0.96
+RandomForest,Clap,Clap,0.92
+RandomForest,Clap,Clap,0.9
+RandomForest,Clap,Clap,0.88
+RandomForest,Clap,Clap,0.94
+RandomForest,Clap,Clap,0.88
+RandomForest,Clap,Clap,0.76
+RandomForest,Clap,Clap,0.78
+RandomForest,Clap,Clap,0.68
+RandomForest,Clap,Clap,0.82
+RandomForest,Clap,Clap,0.58
+RandomForest,Clap,Clap,0.72
+RandomForest,Clap,Arm Cross,0.64
+RandomForest,Clap,Clap,0.88
+RandomForest,Clap,Clap,0.68
+RandomForest,Clap,Clap,0.88
+RandomForest,Clap,Clap,0.7
+RandomForest,Clap,Clap,0.92
+RandomForest,Clap,Clap,0.9
+RandomForest,Clap,Clap,0.94
+RandomForest,Clap,Clap,0.84
+RandomForest,Arm Cross,Arm Cross,0.94
+RandomForest,Arm Cross,Arm Cross,0.84
+RandomForest,Arm Cross,Clap,0.76
+RandomForest,Arm Cross,Arm Cross,0.88
+RandomForest,Arm Cross,Arm Cross,0.62
+RandomForest,Arm Cross,Arm Cross,0.8
+RandomForest,Arm Cross,Arm Cross,0.7
+RandomForest,Arm Cross,Arm Cross,0.7
+RandomForest,Arm Cross,Arm Cross,0.96
+RandomForest,Arm Cross,Arm Cross,0.6
+RandomForest,Arm Cross,Arm Cross,0.86
+RandomForest,Arm Cross,Arm Cross,0.94
+RandomForest,Arm Cross,Arm Cross,0.88
+RandomForest,Arm Cross,Arm Cross,0.98
+RandomForest,Arm Cross,Arm Cross,0.92
+RandomForest,Arm Cross,Arm Cross,0.84
+RandomForest,Arm Cross,Arm Cross,0.78
+RandomForest,Arm Cross,Arm Cross,0.96
+RandomForest,Arm Cross,Arm Cross,0.96
+RandomForest,Arm Cross,Arm Cross,0.9
+RandomForest,Arm Cross,Arm Cross,1.0
+RandomForest,Arm Cross,Arm Cross,1.0
+RandomForest,Arm Cross,Arm Cross,0.96
+RandomForest,Arm Cross,Arm Cross,0.82
+RandomForest,Arm Cross,Arm Cross,0.88
+RandomForest,Arm Cross,Arm Cross,0.8
+RandomForest,Arm Cross,Arm Cross,0.9
+RandomForest,Arm Cross,Arm Cross,0.88
+RandomForest,Arm Cross,Arm Cross,0.84
+RandomForest,Arm Cross,Arm Cross,0.92
+RandomForest,Arm Cross,Arm Cross,0.6
+RandomForest,Arm Cross,Clap,0.5
+RandomForest,Draw X,Draw X,0.66
+RandomForest,Draw X,Draw X,0.62
+RandomForest,Draw X,Draw X,0.76
+RandomForest,Draw X,Draw X,0.66
+RandomForest,Draw X,Draw X,0.46
+RandomForest,Draw X,Draw X,0.74
+RandomForest,Draw X,Draw X,0.54
+RandomForest,Draw X,Draw X,0.48
+RandomForest,Draw X,Draw X,0.42
+RandomForest,Draw X,Draw X,0.38
+RandomForest,Draw X,Draw X,0.42
+RandomForest,Draw X,Draw X,0.56
+RandomForest,Draw X,Draw X,0.7
+RandomForest,Draw X,Draw X,0.76
+RandomForest,Draw X,Draw X,0.52
+RandomForest,Draw X,Draw X,0.64
+RandomForest,Draw X,Draw X,0.7
+RandomForest,Draw X,Draw X,0.44
+RandomForest,Draw X,Draw X,0.34
+RandomForest,Draw X,Draw X,0.8
+RandomForest,Draw X,Draw X,0.86
+RandomForest,Draw X,Draw X,0.82
+RandomForest,Draw X,Draw X,0.54
+RandomForest,Draw X,Triangle,0.28
+RandomForest,Draw X,Draw X,0.54
+RandomForest,Draw X,Draw X,0.48
+RandomForest,Draw X,Draw X,0.72
+RandomForest,Draw X,Draw X,0.84
+RandomForest,Draw X,Draw X,0.62
+RandomForest,Draw X,Draw X,0.76
+RandomForest,Draw X,Draw X,0.82
+RandomForest,Circle CW,Circle CW,0.6
+RandomForest,Circle CW,Circle CW,0.54
+RandomForest,Circle CW,Circle CW,0.5
+RandomForest,Circle CW,Circle CW,0.6
+RandomForest,Circle CW,Circle CW,0.56
+RandomForest,Circle CW,Circle CW,0.5
+RandomForest,Circle CW,Circle CW,0.52
+RandomForest,Circle CW,Circle CW,0.52
+RandomForest,Circle CW,Circle CW,0.82
+RandomForest,Circle CW,Circle CW,0.72
+RandomForest,Circle CW,Circle CW,0.8
+RandomForest,Circle CW,Circle CW,0.76
+RandomForest,Circle CW,Circle CW,0.5
+RandomForest,Circle CW,Circle CW,0.32
+RandomForest,Circle CW,Circle CW,0.46
+RandomForest,Circle CW,Circle CW,0.5
+RandomForest,Circle CW,Circle CW,0.32
+RandomForest,Circle CW,Circle CW,0.42
+RandomForest,Circle CW,Circle CW,0.36
+RandomForest,Circle CW,Wave,0.34
+RandomForest,Circle CW,Circle CW,0.54
+RandomForest,Circle CW,Circle CW,0.68
+RandomForest,Circle CW,Circle CW,0.6
+RandomForest,Circle CW,Circle CW,0.66
+RandomForest,Circle CW,Circle CW,0.4
+RandomForest,Circle CW,Circle CW,0.52
+RandomForest,Circle CW,Circle CW,0.78
+RandomForest,Circle CW,Circle CW,0.42
+RandomForest,Circle CW,Swipe Right,0.42
+RandomForest,Circle CW,Swipe Right,0.58
+RandomForest,Circle CW,Circle CW,0.4
+RandomForest,Circle CW,Circle CW,0.42
+NaiveBayes,Circle CCW,Circle CCW,0.9999985684298112
+NaiveBayes,Circle CCW,Circle CCW,0.9999432678172491
+NaiveBayes,Circle CCW,Circle CCW,0.9999999999959286
+NaiveBayes,Circle CCW,Circle CCW,0.9999999999986962
+NaiveBayes,Circle CCW,Triangle,0.9633809187342108
+NaiveBayes,Circle CCW,Triangle,0.9999998894265428
+NaiveBayes,Circle CCW,Circle CCW,0.9999966159134024
+NaiveBayes,Circle CCW,Triangle,0.999999999890258
+NaiveBayes,Circle CCW,Circle CCW,1.0
+NaiveBayes,Circle CCW,Circle CCW,1.0
+NaiveBayes,Circle CCW,Circle CCW,1.0
+NaiveBayes,Circle CCW,Circle CCW,1.0
+NaiveBayes,Circle CCW,Circle CCW,1.0
+NaiveBayes,Circle CCW,Circle CCW,0.9999999999637055
+NaiveBayes,Circle CCW,Circle CCW,0.9999999999999112
+NaiveBayes,Circle CCW,Circle CCW,0.9999999999995737
+NaiveBayes,Circle CCW,Circle CCW,0.9999999999775895
+NaiveBayes,Circle CCW,Circle CCW,0.999979698068722
+NaiveBayes,Circle CCW,Triangle,0.9999734161826511
+NaiveBayes,Circle CCW,Triangle,0.9999149507761751
+NaiveBayes,Circle CCW,Circle CW,1.0
+NaiveBayes,Circle CCW,Circle CW,1.0
+NaiveBayes,Circle CCW,Circle CW,1.0
+NaiveBayes,Circle CCW,Circle CW,1.0
+NaiveBayes,Circle CCW,Circle CCW,0.9999999999517613
+NaiveBayes,Circle CCW,Circle CCW,1.0
+NaiveBayes,Circle CCW,Circle CCW,0.9999999999957367
+NaiveBayes,Circle CCW,Circle CCW,1.0
+NaiveBayes,Circle CCW,Draw X,0.9830519644038976
+NaiveBayes,Circle CCW,Circle CCW,0.6673500859221705
+NaiveBayes,Circle CCW,Circle CCW,0.9373046234515277
+NaiveBayes,Circle CCW,Circle CCW,0.9999999999515978
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,0.9999999968577225
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,0.9999999999999822
+NaiveBayes,Triangle,Triangle,0.999999999983304
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,0.9999999717582053
+NaiveBayes,Triangle,Circle CCW,0.9999990316057462
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,0.9999999940408699
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,0.9999944859842567
+NaiveBayes,Triangle,Triangle,0.9999999999075904
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Circle CCW,0.9992411164981099
+NaiveBayes,Triangle,Triangle,0.9999999999999787
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Circle CCW,0.9999985731619124
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,0.9987761379752382
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,0.7511908232436538
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,1.0
+NaiveBayes,Triangle,Triangle,0.9999999992837658
+NaiveBayes,Triangle,Wave,0.9985630047999702
+NaiveBayes,Triangle,Wave,1.0
+NaiveBayes,Triangle,Triangle,0.99999999999973
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,0.9999999999998295
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,0.9999999999999964
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,1.0
+NaiveBayes,Swipe Left,Swipe Left,0.9999999999792593
+NaiveBayes,Swipe Left,Swipe Left,0.9999999999841727
+NaiveBayes,Swipe Left,Swipe Left,0.9999999999999982
+NaiveBayes,Swipe Left,Swipe Left,0.9999999999999982
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Wave,0.999999999996092
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,0.9999999999429185
+NaiveBayes,Swipe Right,Circle CW,0.9999993673848604
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,0.999998463353877
+NaiveBayes,Swipe Right,Swipe Right,0.9999999958426358
+NaiveBayes,Swipe Right,Swipe Right,0.9999999953973671
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Circle CW,0.8799059816214267
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Circle CW,0.9999999999437819
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Swipe Right,Swipe Right,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,0.9999764532226195
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,0.99999999999946
+NaiveBayes,Wave,Wave,0.9999980113171908
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Circle CCW,0.9997480569830683
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,0.9999999978706171
+NaiveBayes,Wave,Circle CCW,0.9997893787591455
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,0.9999999998576747
+NaiveBayes,Wave,Wave,0.9999999999985116
+NaiveBayes,Wave,Circle CW,0.9999988369446071
+NaiveBayes,Wave,Wave,0.9999999997962448
+NaiveBayes,Wave,Wave,0.999999999999801
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Draw X,0.7618640135689093
+NaiveBayes,Wave,Draw X,0.9114844482233334
+NaiveBayes,Wave,Swipe Right,0.9868754920245335
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Wave,Wave,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,0.999999998903462
+NaiveBayes,Clap,Clap,0.9999999949485385
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,0.999999999999929
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,0.9999999999999005
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Arm Cross,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Arm Cross,0.9955197292324279
+NaiveBayes,Clap,Clap,0.9999999999999716
+NaiveBayes,Clap,Arm Cross,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,0.9445938989529667
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Clap,Clap,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,0.9999996429817981
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,0.9999999999828333
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,0.9999999999983942
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,0.9999999866211908
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,0.9999999998939799
+NaiveBayes,Arm Cross,Arm Cross,0.9999999398221053
+NaiveBayes,Arm Cross,Arm Cross,1.0
+NaiveBayes,Arm Cross,Arm Cross,0.9999999885680069
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,0.9999999990870672
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,0.9999999998857187
+NaiveBayes,Draw X,Wave,0.9999999898163381
+NaiveBayes,Draw X,Wave,0.9999999958518728
+NaiveBayes,Draw X,Wave,0.9237708781995584
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,0.8430080589911749
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Circle CCW,1.0
+NaiveBayes,Draw X,Circle CCW,0.999998759533357
+NaiveBayes,Draw X,Circle CCW,0.9999999999953104
+NaiveBayes,Draw X,Draw X,0.9998453755662363
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Draw X,Draw X,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,0.9999999999999964
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,0.9999993606279586
+NaiveBayes,Circle CW,Circle CW,0.9999999999999645
+NaiveBayes,Circle CW,Circle CW,1.0
+NaiveBayes,Circle CW,Circle CW,1.0

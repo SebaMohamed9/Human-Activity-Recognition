@@ -1,0 +1,406 @@
+Model,True,Predicted,Count
+KNN,Swipe Left,Swipe Left,32
+KNN,Swipe Left,Swipe Right,0
+KNN,Swipe Left,Wave,0
+KNN,Swipe Left,Clap,0
+KNN,Swipe Left,Arm Cross,0
+KNN,Swipe Left,Draw X,0
+KNN,Swipe Left,Circle CW,0
+KNN,Swipe Left,Circle CCW,0
+KNN,Swipe Left,Triangle,0
+KNN,Swipe Right,Swipe Left,0
+KNN,Swipe Right,Swipe Right,31
+KNN,Swipe Right,Wave,1
+KNN,Swipe Right,Clap,0
+KNN,Swipe Right,Arm Cross,0
+KNN,Swipe Right,Draw X,0
+KNN,Swipe Right,Circle CW,0
+KNN,Swipe Right,Circle CCW,0
+KNN,Swipe Right,Triangle,0
+KNN,Wave,Swipe Left,0
+KNN,Wave,Swipe Right,1
+KNN,Wave,Wave,29
+KNN,Wave,Clap,0
+KNN,Wave,Arm Cross,0
+KNN,Wave,Draw X,2
+KNN,Wave,Circle CW,0
+KNN,Wave,Circle CCW,0
+KNN,Wave,Triangle,0
+KNN,Clap,Swipe Left,0
+KNN,Clap,Swipe Right,0
+KNN,Clap,Wave,0
+KNN,Clap,Clap,32
+KNN,Clap,Arm Cross,0
+KNN,Clap,Draw X,0
+KNN,Clap,Circle CW,0
+KNN,Clap,Circle CCW,0
+KNN,Clap,Triangle,0
+KNN,Arm Cross,Swipe Left,0
+KNN,Arm Cross,Swipe Right,0
+KNN,Arm Cross,Wave,0
+KNN,Arm Cross,Clap,7
+KNN,Arm Cross,Arm Cross,25
+KNN,Arm Cross,Draw X,0
+KNN,Arm Cross,Circle CW,0
+KNN,Arm Cross,Circle CCW,0
+KNN,Arm Cross,Triangle,0
+KNN,Draw X,Swipe Left,0
+KNN,Draw X,Swipe Right,0
+KNN,Draw X,Wave,3
+KNN,Draw X,Clap,0
+KNN,Draw X,Arm Cross,0
+KNN,Draw X,Draw X,27
+KNN,Draw X,Circle CW,0
+KNN,Draw X,Circle CCW,0
+KNN,Draw X,Triangle,1
+KNN,Circle CW,Swipe Left,0
+KNN,Circle CW,Swipe Right,4
+KNN,Circle CW,Wave,4
+KNN,Circle CW,Clap,0
+KNN,Circle CW,Arm Cross,0
+KNN,Circle CW,Draw X,2
+KNN,Circle CW,Circle CW,22
+KNN,Circle CW,Circle CCW,0
+KNN,Circle CW,Triangle,0
+KNN,Circle CCW,Swipe Left,3
+KNN,Circle CCW,Swipe Right,0
+KNN,Circle CCW,Wave,3
+KNN,Circle CCW,Clap,0
+KNN,Circle CCW,Arm Cross,0
+KNN,Circle CCW,Draw X,3
+KNN,Circle CCW,Circle CW,0
+KNN,Circle CCW,Circle CCW,11
+KNN,Circle CCW,Triangle,12
+KNN,Triangle,Swipe Left,0
+KNN,Triangle,Swipe Right,0
+KNN,Triangle,Wave,2
+KNN,Triangle,Clap,0
+KNN,Triangle,Arm Cross,0
+KNN,Triangle,Draw X,0
+KNN,Triangle,Circle CW,0
+KNN,Triangle,Circle CCW,2
+KNN,Triangle,Triangle,28
+SVM,Swipe Left,Swipe Left,31
+SVM,Swipe Left,Swipe Right,0
+SVM,Swipe Left,Wave,0
+SVM,Swipe Left,Clap,0
+SVM,Swipe Left,Arm Cross,0
+SVM,Swipe Left,Draw X,1
+SVM,Swipe Left,Circle CW,0
+SVM,Swipe Left,Circle CCW,0
+SVM,Swipe Left,Triangle,0
+SVM,Swipe Right,Swipe Left,0
+SVM,Swipe Right,Swipe Right,30
+SVM,Swipe Right,Wave,2
+SVM,Swipe Right,Clap,0
+SVM,Swipe Right,Arm Cross,0
+SVM,Swipe Right,Draw X,0
+SVM,Swipe Right,Circle CW,0
+SVM,Swipe Right,Circle CCW,0
+SVM,Swipe Right,Triangle,0
+SVM,Wave,Swipe Left,0
+SVM,Wave,Swipe Right,0
+SVM,Wave,Wave,25
+SVM,Wave,Clap,0
+SVM,Wave,Arm Cross,3
+SVM,Wave,Draw X,0
+SVM,Wave,Circle CW,2
+SVM,Wave,Circle CCW,2
+SVM,Wave,Triangle,0
+SVM,Clap,Swipe Left,0
+SVM,Clap,Swipe Right,0
+SVM,Clap,Wave,0
+SVM,Clap,Clap,30
+SVM,Clap,Arm Cross,2
+SVM,Clap,Draw X,0
+SVM,Clap,Circle CW,0
+SVM,Clap,Circle CCW,0
+SVM,Clap,Triangle,0
+SVM,Arm Cross,Swipe Left,0
+SVM,Arm Cross,Swipe Right,0
+SVM,Arm Cross,Wave,0
+SVM,Arm Cross,Clap,1
+SVM,Arm Cross,Arm Cross,31
+SVM,Arm Cross,Draw X,0
+SVM,Arm Cross,Circle CW,0
+SVM,Arm Cross,Circle CCW,0
+SVM,Arm Cross,Triangle,0
+SVM,Draw X,Swipe Left,0
+SVM,Draw X,Swipe Right,0
+SVM,Draw X,Wave,1
+SVM,Draw X,Clap,0
+SVM,Draw X,Arm Cross,1
+SVM,Draw X,Draw X,29
+SVM,Draw X,Circle CW,0
+SVM,Draw X,Circle CCW,0
+SVM,Draw X,Triangle,0
+SVM,Circle CW,Swipe Left,0
+SVM,Circle CW,Swipe Right,0
+SVM,Circle CW,Wave,0
+SVM,Circle CW,Clap,0
+SVM,Circle CW,Arm Cross,0
+SVM,Circle CW,Draw X,0
+SVM,Circle CW,Circle CW,32
+SVM,Circle CW,Circle CCW,0
+SVM,Circle CW,Triangle,0
+SVM,Circle CCW,Swipe Left,0
+SVM,Circle CCW,Swipe Right,0
+SVM,Circle CCW,Wave,0
+SVM,Circle CCW,Clap,0
+SVM,Circle CCW,Arm Cross,0
+SVM,Circle CCW,Draw X,4
+SVM,Circle CCW,Circle CW,3
+SVM,Circle CCW,Circle CCW,19
+SVM,Circle CCW,Triangle,6
+SVM,Triangle,Swipe Left,0
+SVM,Triangle,Swipe Right,0
+SVM,Triangle,Wave,1
+SVM,Triangle,Clap,0
+SVM,Triangle,Arm Cross,0
+SVM,Triangle,Draw X,0
+SVM,Triangle,Circle CW,0
+SVM,Triangle,Circle CCW,2
+SVM,Triangle,Triangle,29
+DecisionTree,Swipe Left,Swipe Left,30
+DecisionTree,Swipe Left,Swipe Right,0
+DecisionTree,Swipe Left,Wave,0
+DecisionTree,Swipe Left,Clap,0
+DecisionTree,Swipe Left,Arm Cross,0
+DecisionTree,Swipe Left,Draw X,1
+DecisionTree,Swipe Left,Circle CW,0
+DecisionTree,Swipe Left,Circle CCW,1
+DecisionTree,Swipe Left,Triangle,0
+DecisionTree,Swipe Right,Swipe Left,1
+DecisionTree,Swipe Right,Swipe Right,28
+DecisionTree,Swipe Right,Wave,0
+DecisionTree,Swipe Right,Clap,0
+DecisionTree,Swipe Right,Arm Cross,0
+DecisionTree,Swipe Right,Draw X,0
+DecisionTree,Swipe Right,Circle CW,1
+DecisionTree,Swipe Right,Circle CCW,2
+DecisionTree,Swipe Right,Triangle,0
+DecisionTree,Wave,Swipe Left,0
+DecisionTree,Wave,Swipe Right,0
+DecisionTree,Wave,Wave,24
+DecisionTree,Wave,Clap,0
+DecisionTree,Wave,Arm Cross,0
+DecisionTree,Wave,Draw X,5
+DecisionTree,Wave,Circle CW,0
+DecisionTree,Wave,Circle CCW,2
+DecisionTree,Wave,Triangle,1
+DecisionTree,Clap,Swipe Left,0
+DecisionTree,Clap,Swipe Right,0
+DecisionTree,Clap,Wave,2
+DecisionTree,Clap,Clap,27
+DecisionTree,Clap,Arm Cross,3
+DecisionTree,Clap,Draw X,0
+DecisionTree,Clap,Circle CW,0
+DecisionTree,Clap,Circle CCW,0
+DecisionTree,Clap,Triangle,0
+DecisionTree,Arm Cross,Swipe Left,0
+DecisionTree,Arm Cross,Swipe Right,0
+DecisionTree,Arm Cross,Wave,0
+DecisionTree,Arm Cross,Clap,3
+DecisionTree,Arm Cross,Arm Cross,29
+DecisionTree,Arm Cross,Draw X,0
+DecisionTree,Arm Cross,Circle CW,0
+DecisionTree,Arm Cross,Circle CCW,0
+DecisionTree,Arm Cross,Triangle,0
+DecisionTree,Draw X,Swipe Left,1
+DecisionTree,Draw X,Swipe Right,0
+DecisionTree,Draw X,Wave,2
+DecisionTree,Draw X,Clap,0
+DecisionTree,Draw X,Arm Cross,0
+DecisionTree,Draw X,Draw X,24
+DecisionTree,Draw X,Circle CW,0
+DecisionTree,Draw X,Circle CCW,1
+DecisionTree,Draw X,Triangle,3
+DecisionTree,Circle CW,Swipe Left,0
+DecisionTree,Circle CW,Swipe Right,3
+DecisionTree,Circle CW,Wave,1
+DecisionTree,Circle CW,Clap,0
+DecisionTree,Circle CW,Arm Cross,0
+DecisionTree,Circle CW,Draw X,0
+DecisionTree,Circle CW,Circle CW,25
+DecisionTree,Circle CW,Circle CCW,2
+DecisionTree,Circle CW,Triangle,1
+DecisionTree,Circle CCW,Swipe Left,0
+DecisionTree,Circle CCW,Swipe Right,0
+DecisionTree,Circle CCW,Wave,3
+DecisionTree,Circle CCW,Clap,0
+DecisionTree,Circle CCW,Arm Cross,0
+DecisionTree,Circle CCW,Draw X,3
+DecisionTree,Circle CCW,Circle CW,0
+DecisionTree,Circle CCW,Circle CCW,22
+DecisionTree,Circle CCW,Triangle,4
+DecisionTree,Triangle,Swipe Left,0
+DecisionTree,Triangle,Swipe Right,0
+DecisionTree,Triangle,Wave,1
+DecisionTree,Triangle,Clap,0
+DecisionTree,Triangle,Arm Cross,0
+DecisionTree,Triangle,Draw X,3
+DecisionTree,Triangle,Circle CW,0
+DecisionTree,Triangle,Circle CCW,0
+DecisionTree,Triangle,Triangle,28
+RandomForest,Swipe Left,Swipe Left,32
+RandomForest,Swipe Left,Swipe Right,0
+RandomForest,Swipe Left,Wave,0
+RandomForest,Swipe Left,Clap,0
+RandomForest,Swipe Left,Arm Cross,0
+RandomForest,Swipe Left,Draw X,0
+RandomForest,Swipe Left,Circle CW,0
+RandomForest,Swipe Left,Circle CCW,0
+RandomForest,Swipe Left,Triangle,0
+RandomForest,Swipe Right,Swipe Left,0
+RandomForest,Swipe Right,Swipe Right,30
+RandomForest,Swipe Right,Wave,1
+RandomForest,Swipe Right,Clap,0
+RandomForest,Swipe Right,Arm Cross,0
+RandomForest,Swipe Right,Draw X,0
+RandomForest,Swipe Right,Circle CW,1
+RandomForest,Swipe Right,Circle CCW,0
+RandomForest,Swipe Right,Triangle,0
+RandomForest,Wave,Swipe Left,0
+RandomForest,Wave,Swipe Right,0
+RandomForest,Wave,Wave,31
+RandomForest,Wave,Clap,0
+RandomForest,Wave,Arm Cross,0
+RandomForest,Wave,Draw X,0
+RandomForest,Wave,Circle CW,1
+RandomForest,Wave,Circle CCW,0
+RandomForest,Wave,Triangle,0
+RandomForest,Clap,Swipe Left,0
+RandomForest,Clap,Swipe Right,0
+RandomForest,Clap,Wave,0
+RandomForest,Clap,Clap,31
+RandomForest,Clap,Arm Cross,1
+RandomForest,Clap,Draw X,0
+RandomForest,Clap,Circle CW,0
+RandomForest,Clap,Circle CCW,0
+RandomForest,Clap,Triangle,0
+RandomForest,Arm Cross,Swipe Left,0
+RandomForest,Arm Cross,Swipe Right,0
+RandomForest,Arm Cross,Wave,0
+RandomForest,Arm Cross,Clap,2
+RandomForest,Arm Cross,Arm Cross,30
+RandomForest,Arm Cross,Draw X,0
+RandomForest,Arm Cross,Circle CW,0
+RandomForest,Arm Cross,Circle CCW,0
+RandomForest,Arm Cross,Triangle,0
+RandomForest,Draw X,Swipe Left,0
+RandomForest,Draw X,Swipe Right,0
+RandomForest,Draw X,Wave,0
+RandomForest,Draw X,Clap,0
+RandomForest,Draw X,Arm Cross,0
+RandomForest,Draw X,Draw X,30
+RandomForest,Draw X,Circle CW,0
+RandomForest,Draw X,Circle CCW,0
+RandomForest,Draw X,Triangle,1
+RandomForest,Circle CW,Swipe Left,0
+RandomForest,Circle CW,Swipe Right,2
+RandomForest,Circle CW,Wave,1
+RandomForest,Circle CW,Clap,0
+RandomForest,Circle CW,Arm Cross,0
+RandomForest,Circle CW,Draw X,0
+RandomForest,Circle CW,Circle CW,29
+RandomForest,Circle CW,Circle CCW,0
+RandomForest,Circle CW,Triangle,0
+RandomForest,Circle CCW,Swipe Left,1
+RandomForest,Circle CCW,Swipe Right,0
+RandomForest,Circle CCW,Wave,2
+RandomForest,Circle CCW,Clap,0
+RandomForest,Circle CCW,Arm Cross,0
+RandomForest,Circle CCW,Draw X,0
+RandomForest,Circle CCW,Circle CW,2
+RandomForest,Circle CCW,Circle CCW,25
+RandomForest,Circle CCW,Triangle,2
+RandomForest,Triangle,Swipe Left,0
+RandomForest,Triangle,Swipe Right,0
+RandomForest,Triangle,Wave,2
+RandomForest,Triangle,Clap,0
+RandomForest,Triangle,Arm Cross,0
+RandomForest,Triangle,Draw X,1
+RandomForest,Triangle,Circle CW,0
+RandomForest,Triangle,Circle CCW,1
+RandomForest,Triangle,Triangle,28
+NaiveBayes,Swipe Left,Swipe Left,32
+NaiveBayes,Swipe Left,Swipe Right,0
+NaiveBayes,Swipe Left,Wave,0
+NaiveBayes,Swipe Left,Clap,0
+NaiveBayes,Swipe Left,Arm Cross,0
+NaiveBayes,Swipe Left,Draw X,0
+NaiveBayes,Swipe Left,Circle CW,0
+NaiveBayes,Swipe Left,Circle CCW,0
+NaiveBayes,Swipe Left,Triangle,0
+NaiveBayes,Swipe Right,Swipe Left,0
+NaiveBayes,Swipe Right,Swipe Right,28
+NaiveBayes,Swipe Right,Wave,1
+NaiveBayes,Swipe Right,Clap,0
+NaiveBayes,Swipe Right,Arm Cross,0
+NaiveBayes,Swipe Right,Draw X,0
+NaiveBayes,Swipe Right,Circle CW,3
+NaiveBayes,Swipe Right,Circle CCW,0
+NaiveBayes,Swipe Right,Triangle,0
+NaiveBayes,Wave,Swipe Left,0
+NaiveBayes,Wave,Swipe Right,1
+NaiveBayes,Wave,Wave,26
+NaiveBayes,Wave,Clap,0
+NaiveBayes,Wave,Arm Cross,0
+NaiveBayes,Wave,Draw X,2
+NaiveBayes,Wave,Circle CW,1
+NaiveBayes,Wave,Circle CCW,2
+NaiveBayes,Wave,Triangle,0
+NaiveBayes,Clap,Swipe Left,0
+NaiveBayes,Clap,Swipe Right,0
+NaiveBayes,Clap,Wave,0
+NaiveBayes,Clap,Clap,29
+NaiveBayes,Clap,Arm Cross,3
+NaiveBayes,Clap,Draw X,0
+NaiveBayes,Clap,Circle CW,0
+NaiveBayes,Clap,Circle CCW,0
+NaiveBayes,Clap,Triangle,0
+NaiveBayes,Arm Cross,Swipe Left,0
+NaiveBayes,Arm Cross,Swipe Right,0
+NaiveBayes,Arm Cross,Wave,0
+NaiveBayes,Arm Cross,Clap,0
+NaiveBayes,Arm Cross,Arm Cross,32
+NaiveBayes,Arm Cross,Draw X,0
+NaiveBayes,Arm Cross,Circle CW,0
+NaiveBayes,Arm Cross,Circle CCW,0
+NaiveBayes,Arm Cross,Triangle,0
+NaiveBayes,Draw X,Swipe Left,0
+NaiveBayes,Draw X,Swipe Right,0
+NaiveBayes,Draw X,Wave,3
+NaiveBayes,Draw X,Clap,0
+NaiveBayes,Draw X,Arm Cross,0
+NaiveBayes,Draw X,Draw X,25
+NaiveBayes,Draw X,Circle CW,0
+NaiveBayes,Draw X,Circle CCW,3
+NaiveBayes,Draw X,Triangle,0
+NaiveBayes,Circle CW,Swipe Left,0
+NaiveBayes,Circle CW,Swipe Right,0
+NaiveBayes,Circle CW,Wave,0
+NaiveBayes,Circle CW,Clap,0
+NaiveBayes,Circle CW,Arm Cross,0
+NaiveBayes,Circle CW,Draw X,0
+NaiveBayes,Circle CW,Circle CW,32
+NaiveBayes,Circle CW,Circle CCW,0
+NaiveBayes,Circle CW,Triangle,0
+NaiveBayes,Circle CCW,Swipe Left,0
+NaiveBayes,Circle CCW,Swipe Right,0
+NaiveBayes,Circle CCW,Wave,0
+NaiveBayes,Circle CCW,Clap,0
+NaiveBayes,Circle CCW,Arm Cross,0
+NaiveBayes,Circle CCW,Draw X,1
+NaiveBayes,Circle CCW,Circle CW,4
+NaiveBayes,Circle CCW,Circle CCW,22
+NaiveBayes,Circle CCW,Triangle,5
+NaiveBayes,Triangle,Swipe Left,0
+NaiveBayes,Triangle,Swipe Right,0
+NaiveBayes,Triangle,Wave,2
+NaiveBayes,Triangle,Clap,0
+NaiveBayes,Triangle,Arm Cross,0
+NaiveBayes,Triangle,Draw X,0
+NaiveBayes,Triangle,Circle CW,0
+NaiveBayes,Triangle,Circle CCW,3
+NaiveBayes,Triangle,Triangle,27
