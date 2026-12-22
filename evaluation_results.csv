@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1
+KNN,0.826,0.846,0.826,0.815
+SVM,0.892,0.893,0.892,0.889
+DecisionTree,0.826,0.833,0.826,0.827
+RandomForest,0.927,0.929,0.927,0.926
+NaiveBayes,0.882,0.885,0.881,0.881
